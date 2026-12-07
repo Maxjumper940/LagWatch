@@ -1,0 +1,18 @@
+name: LagWatch
+version: 1.0.0
+main: com.example.lagwatch.LagWatchPlugin
+api-version: '1.21'
+authors: [MaxJumper_, Casual_DAViD]
+description: Saves a snapshot of chunks, entities, players and busy plugins when TPS drops.
+softdepend: [spark]
+
+commands:
+  lagwatch:
+    description: LagWatch status, snapshots and teleport to laggy chunks.
+    usage: /lagwatch [now|last|tp <number>|reload]
+    permission: lagwatch.admin
+
+permissions:
+  lagwatch.admin:
+    description: Use /lagwatch and receive lag alerts.
+    default: op

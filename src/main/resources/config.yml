@@ -1,0 +1,10 @@
+# Take a snapshot when TPS stays below this value...
+tps-threshold: 15.0
+# ...for this many seconds in a row.
+trigger-seconds: 10
+# Minimum minutes between automatic snapshots.
+cooldown-minutes: 5
+# How many of the busiest chunks to list.
+top-chunks: 10
+# Use Spark's TPS/MSPT numbers when Spark is available.
+use-spark: true
